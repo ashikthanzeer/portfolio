@@ -15,7 +15,7 @@ export interface ProjectItem {
   id: string;
   title: string;
   stack: string[];
-  category: "AI & Systems" | "Web & Platforms" | "Automation & Tools" | "Enterprise Software";
+  category: "AI & Systems" | "Web & Platforms" | "Automation & Tools" | "Enterprise Software" | "FinTech";
   points: string[];
   featured?: boolean;
   githubUrl?: string;
@@ -118,6 +118,22 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
 ];
 
 export const PROJECTS_LIST: ProjectItem[] = [
+  {
+    id: "accordly",
+    title: "Accordly",
+    stack: ["Next.js", "React", "Typescript", "Tailwind CSS", "PayPal REST APIs", "Groq API"],
+    category: "FinTech",
+    featured: true,
+    points: [
+      "Collaborated with a team to develop Accordly, an AI-powered Scope-to-Cash platform designed to streamline agreement analysis, change approvals, payments, and financial tracking.",
+      "Contributed to Next.js interfaces and backend service workflows for project management, agreement ingestion, scope analysis, and secure client approval workflows.",
+      "Implemented AI-powered agreement analysis using structured extraction, evidence citations, and scope classification against confirmed baselines.",
+      "Developed versioned change-order workflows with deterministic pricing, secure token-based client approvals, immutable approval snapshots, and version history.",
+      "Integrated PayPal invoicing with webhook signature verification, idempotent event processing, and authoritative payment reconciliation.",
+    ],
+    githubUrl: "https://github.com/ashikthanzeer/accordly",
+    liveUrl: "https://accordly-web.vercel.app",
+  },
   {
     id: "refind",
     title: "ReFind",
@@ -226,7 +242,7 @@ export const PROJECTS_LIST: ProjectItem[] = [
       "Designed an intuitive interface for uploading response data and viewing calculated scores.",
     ],
     githubUrl: "https://github.com/ashikthanzeer/scorefusion",
-    liveUrl: "https://civicgrid.vercel.app",
+    liveUrl: "https://scorefusion.vercel.app",
   },
   {
     id: "expense-tracker",
@@ -239,7 +255,7 @@ export const PROJECTS_LIST: ProjectItem[] = [
       "Designed dashboards for monitoring spending patterns and managing shared expenses efficiently.",
     ],
     githubUrl: "https://github.com/ashikthanzeer/expense-tracker",
-    liveUrl: "https://groupexptracker.vercel.app",
+    liveUrl: "https://groupexpensetracker.vercel.app",
   },
 ];
 
@@ -256,10 +272,10 @@ export const LEADERSHIP_LIST: LeadershipItem[] = [
   },
   {
     role: "Web Development Lead",
-    organization: "Institution's Innovation Council (IIC) CET",
+    organization: "AICTE IDEA Lab CET",
     period: "August 2026 – Present",
     description:
-      "Serving as the Web Development Lead at the Institution's Innovation Council (IIC), CET, contributing to its web development initiatives. Developed the AICTE IDEA Lab website to showcase the laboratory, its facilities, and innovation activities.",
+      "Serving as the Web Development Lead at the AICTE IDEALab Committee of CET, contributing to its web development initiatives. Developed the AICTE IDEA Lab website to showcase the laboratory, its facilities, and innovation activities.",
   },
   {
     role: "Department Magazine - Proofreading Team",
@@ -305,6 +321,7 @@ export const WORK_EXPERIENCE_LIST: WorkExperienceItem[] = [
     position: "Front-end AI Engineering Intern",
     company: "FlyRank AI",
     period: "September 2026 - Present",
+    certificateUrls: ["/flyrank-confirmation-letter.pdf", "/flyrank-ai-fluency.pdf",],
   },
 ];
 export const HACKATHON_ITEM: HackathonItem = {

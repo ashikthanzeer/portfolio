@@ -8,7 +8,7 @@ import { InteractiveCard } from "./ui/InteractiveCard";
 import { variantA, staggerContainer, SplitText } from "@/utils/animations";
 import { MagneticButton } from "./ui/MagneticButton";
 
-const categories = ["All", "AI & Systems", "Web & Platforms", "Automation & Tools", "Enterprise Software"];
+const categories = ["All", "AI & Systems", "Web & Platforms", "Automation & Tools", "Enterprise Software", "FinTech"];
 
 export const Projects = () => {
   const [activeCategory, setActiveCategory] = useState("All");
@@ -31,7 +31,7 @@ export const Projects = () => {
           <div className="flex items-center gap-3">
             <span className="w-8 h-px bg-primary/50" />
             <h2 className="text-3xl md:text-4xl font-bold tracking-tight text-content-primary">
-              <SplitText text="Selected Projects" />
+              <SplitText text="Projects" />
             </h2>
           </div>
           <motion.p variants={variantA} className="text-content-muted max-w-2xl text-sm md:text-base">

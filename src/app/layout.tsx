@@ -17,7 +17,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: "Ashik Muhammed T — Computer Science & Data Science Undergrad",
+  title: "Ashik Muhammed T — Portfolio",
   description:
     "Portfolio of Ashik Muhammed T — CSE student at College of Engineering Trivandrum & BS Data Science at IIT Madras. Building software, data science models, and real-world tools.",
   icons: {

@@ -77,14 +77,17 @@ export const WorkExperience = () => {
                   </a>
                 )}
                 {item.certificateUrls && item.certificateUrls.length > 0 && (
-                  <a
-                    href={item.certificateUrls[0]}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="p-1.5 text-content-muted hover:text-primary transition-colors"
-                  >
-                    <FileCheck className="w-4 h-4" />
-                  </a>
+                  item.certificateUrls.map((url, index) => (
+                    <a
+                      key={index}
+                      href={url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="p-1.5 text-content-muted hover:text-primary transition-colors"
+                    >
+                      <FileCheck className="w-4 h-4" />
+                    </a>
+                  ))
                 )}
               </div>
             </InteractiveCard>

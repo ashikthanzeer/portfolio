@@ -320,8 +320,8 @@ export const WORK_EXPERIENCE_LIST: WorkExperienceItem[] = [
   {
     position: "Front-end AI Engineering Intern",
     company: "FlyRank AI",
-    period: "September 2026 - Present",
-    certificateUrls: ["/flyrank-ai-fluency.pdf", "/flyrank-confirmation-letter.pdf",],
+    period: "September - November 2026",
+    certificateUrls: ["/flyrank-frontend.pdf", "/flyrank-ai-fluency.pdf", "/flyrank-confirmation-letter.pdf",],
   },
 ];
 export const HACKATHON_ITEM: HackathonItem = {

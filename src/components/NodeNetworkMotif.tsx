@@ -44,7 +44,7 @@ export const NodeNetworkMotif = () => {
       const rect = containerRef.current.getBoundingClientRect();
       width = rect.width;
       height = rect.height;
-      
+
       // Handle high-DPI displays for crisp rendering
       const dpr = window.devicePixelRatio || 1;
       canvas.width = width * dpr;

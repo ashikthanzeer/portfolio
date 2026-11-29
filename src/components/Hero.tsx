@@ -69,7 +69,7 @@ export const Hero = () => {
                 <div className="absolute inset-0 bg-primary-muted translate-y-[100%] group-hover:translate-y-0 transition-transform duration-300 ease-out" />
                 <span className="relative z-10 flex items-center gap-2">
                   <FileText className="w-4 h-4 text-primary" />
-                  Download Resume
+                  Download CV
                 </span>
               </MagneticButton>
             </motion.div>
@@ -126,7 +126,7 @@ export const Hero = () => {
           </motion.div>
         </motion.div>
 
-        
+
       </div>
     </section>
   );

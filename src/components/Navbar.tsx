@@ -86,7 +86,7 @@ export const Navbar = () => {
             <div className="absolute inset-0 bg-surface-hover translate-y-[100%] group-hover:translate-y-0 transition-transform duration-300 ease-out" />
             <span className="relative z-10 flex items-center gap-1.5">
               <FileText className="w-3.5 h-3.5 group-hover:text-primary transition-colors" />
-              Resume
+              CV
             </span>
           </MagneticButton>
           <MagneticButton href="#contact" className="group items-center gap-1 px-3.5 py-1.5 text-xs font-semibold text-bg bg-primary hover:bg-primary-hover rounded transition-colors overflow-hidden">
@@ -136,7 +136,7 @@ export const Navbar = () => {
               className="flex items-center justify-center gap-2 py-2 text-xs font-medium text-content-primary border border-hairline rounded hover:bg-surface-hover"
             >
               <FileText className="w-3.5 h-3.5" />
-              View Resume
+              View CV
             </a>
             <a
               href="#contact"

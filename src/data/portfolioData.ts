@@ -59,7 +59,7 @@ export const PERSONAL_INFO = {
     linkedinUrl: "https://linkedin.com/in/ashikthanzeer",
     github: "github.com/ashikthanzeer",
     githubUrl: "https://github.com/ashikthanzeer",
-    resumeUrl: "/resume.pdf",
+    resumeUrl: "/cv.pdf",
   },
   metrics: [
     { label: "B.Tech CSE (CET)", value: 9.66, isDecimal: true, suffix: " CGPA" },
@@ -97,11 +97,15 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
   },
   {
     category: "Web Technologies",
-    skills: ["HTML", "CSS", "JavaScript", "React"],
+    skills: ["HTML", "CSS", "JavaScript", "React", "TypeScript", "REST API"],
   },
   {
     category: "Frameworks / Libraries",
     skills: ["NumPy", "Pandas", "Next.js", "Node.js"],
+  },
+  {
+    category: "Artificial Intelligence",
+    skills: ["Generative AI", "LLMs"],
   },
   {
     category: "Databases",
@@ -110,10 +114,6 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
   {
     category: "Tools",
     skills: ["Git", "GitHub", "Linux"],
-  },
-  {
-    category: "Core Concepts",
-    skills: ["Data Structures", "Object-Oriented Programming", "Problem Solving"],
   },
 ];
 
